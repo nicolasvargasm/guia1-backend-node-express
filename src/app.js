@@ -8,6 +8,12 @@ app.get("/", (req, res) => {
   res.send("Bienvenido al backend con Node.js y Express");
 });
 
+app.get("/saludo", (req, res) => {
+  res.json({
+    mensaje: "Bienvenido al backend con Node.js y Express",
+  });
+});
+
 app.get("/productos", (req, res) => {
   res.json([
     { id: 1, nombre: "Teclado mecánico" },
