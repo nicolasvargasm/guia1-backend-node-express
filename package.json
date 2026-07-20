@@ -1,0 +1,12 @@
+{
+  "name": "guia1-backend-node-express",
+  "version": "1.0.0",
+  "description": "Proyecto backend con Node.js y Express - Guía de Git",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
